@@ -9,7 +9,6 @@
 ![Android](https://img.shields.io/badge/Android-11%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-4.0.1-FF7900?style=flat-square)
 ![Free](https://img.shields.io/badge/Price-Free-3C873A?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Android-555555?style=flat-square)
 
 </div>
 
@@ -17,18 +16,21 @@
 
 ## دانلود توبینو
 
+نسخه‌های جدید ابتدا در گیت‌هاب منتشر می‌شوند. انتشار همان نسخه در بازار و مایکت ممکن است به‌دلیل بررسی فروشگاه‌ها یک تا سه روز زمان ببرد.
 
-[![Bazaar Download](https://img.shields.io/badge/Bazaar-Download-3C873A?style=for-the-badge)](https://cafebazaar.ir/app/com.aistudio.zirnevisyar.qtxvpm)
-[![Myket Download](https://img.shields.io/badge/Myket-Download-6FC3C5?style=for-the-badge)](https://myket.ir/app/com.aistudio.zirnevisyar.qtxvpm)
-[![GitHub APK](https://img.shields.io/badge/GitHub-Direct%20APK-FF7900?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tubeeno/Tubeeno/releases/latest)
+برای دریافت برنامه، از یکی از سه روش زیر استفاده کنید:
+
+<p align="center">
+  <a href="https://cafebazaar.ir/app/com.aistudio.zirnevisyar.qtxvpm"><img src="https://img.shields.io/badge/Bazaar-Download-3C873A?style=for-the-badge" alt="Bazaar Download"></a>
+  <a href="https://myket.ir/app/com.aistudio.zirnevisyar.qtxvpm"><img src="https://img.shields.io/badge/Myket-Download-6FC3C5?style=for-the-badge" alt="Myket Download"></a>
+  <a href="https://github.com/Tubeeno/Tubeeno/releases/latest"><img src="https://img.shields.io/badge/GitHub-Direct%20APK-FF7900?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Direct APK"></a>
+</p>
 
 - [دانلود از بازار](https://cafebazaar.ir/app/com.aistudio.zirnevisyar.qtxvpm)
 - [دانلود از مایکت](https://myket.ir/app/com.aistudio.zirnevisyar.qtxvpm)
 - [دانلود مستقیم APK از گیت‌هاب](https://github.com/Tubeeno/Tubeeno/releases/latest)
 
-**زمان انتشار نسخه‌ها:** نسخه‌های جدید ابتدا در گیت‌هاب منتشر می‌شوند. انتشار همان نسخه در بازار و مایکت ممکن است به‌دلیل فرایند بررسی فروشگاه‌ها یک تا سه روز زمان ببرد. اگر هنوز نسخه جدید در فروشگاه نمایش داده نمی‌شود، می‌توانید منتظر تأیید آن بمانید یا نسخه رسمی را از گیت‌هاب دریافت کنید.
-
----
+اگر نسخه جدید هنوز در فروشگاه نمایش داده نمی‌شود، می‌توانید منتظر تأیید آن بمانید یا فایل رسمی را از گیت‌هاب دریافت کنید.
 
 ## توبینو چیست؟
 
@@ -41,7 +43,7 @@
 ## قابلیت‌ها
 
 - ترجمه زیرنویس‌های یوتیوب و نمایش آن‌ها به زبان فارسی
-- خواندن زیرنویس از طریق سرویس Accessibility
+- خواندن متن زیرنویس از طریق سرویس Accessibility
 - تشخیص متن زیرنویس از طریق اسکن صفحه و OCR
 - تشخیص گفتار از صدای پخش‌شده ویدئو با مدل‌های Vosk
 - امکان دانلود و انتخاب مدل‌های زبان
