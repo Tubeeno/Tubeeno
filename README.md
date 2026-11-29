@@ -17,7 +17,6 @@
 
 ## دانلود توبینو
 
-<در صورت نمایش مستقیم Markdown، لینک‌های زیر را استفاده کنید.>
 
 [![Bazaar Download](https://img.shields.io/badge/Bazaar-Download-3C873A?style=for-the-badge)](https://cafebazaar.ir/app/com.aistudio.zirnevisyar.qtxvpm)
 [![Myket Download](https://img.shields.io/badge/Myket-Download-6FC3C5?style=for-the-badge)](https://myket.ir/app/com.aistudio.zirnevisyar.qtxvpm)
