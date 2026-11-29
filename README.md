@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://cafebazaar.ir/app/com.aistudio.zirnevisyar.qtxvpm"><img src="https://img.shields.io/badge/Bazaar-Download-3C873A?style=for-the-badge" alt="Bazaar Download"></a>
-  <a href="https://myket.ir/app/com.aistudio.zirnevisyar.qtxvpm"><img src="https://img.shields.io/badge/Myket-Download-6FC3C5?style=for-the-badge" alt="Myket Download"></a>
+  <a href="https://myket.ir/app/com.aistudio.zirnevisyar.qtxvpm"><img src="https://img.shields.io/badge/Myket-Download-6F3FC5?style=for-the-badge" alt="Myket Download"></a>
   <a href="https://github.com/Tubeeno/Tubeeno/releases/latest"><img src="https://img.shields.io/badge/GitHub-Direct%20APK-FF7900?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Direct APK"></a>
 </p>
 
@@ -71,12 +71,32 @@
 
 توبینو برای قابلیت‌های مختلف از مجوزهای زیر استفاده می‌کند:
 
-| مجوز | کاربرد |
-|---|---|
-| Accessibility | خواندن متن زیرنویس از رابط یوتیوب |
-| نمایش روی سایر برنامه‌ها | نمایش زیرنویس فارسی روی صفحه |
-| ضبط صدا | دریافت صدای پخش‌شده ویدئو برای تشخیص گفتار |
-| ضبط یا اشتراک صفحه | اسکن زیرنویس روی صفحه |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="right">مجوز</th>
+      <th align="right">کاربرد</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">Accessibility</td>
+      <td align="right">خواندن متن زیرنویس از رابط یوتیوب</td>
+    </tr>
+    <tr>
+      <td align="right">نمایش روی سایر برنامه‌ها</td>
+      <td align="right">نمایش زیرنویس فارسی روی صفحه</td>
+    </tr>
+    <tr>
+      <td align="right">ضبط صدا</td>
+      <td align="right">دریافت صدای پخش‌شده ویدئو برای تشخیص گفتار</td>
+    </tr>
+    <tr>
+      <td align="right">ضبط یا اشتراک صفحه</td>
+      <td align="right">اسکن زیرنویس روی صفحه</td>
+    </tr>
+  </tbody>
+</table>
 
 مجوز Accessibility اختیاری است و می‌توانید از روش‌های جایگزین استفاده کنید.
 
@@ -103,9 +123,7 @@
 
 [مشاهده گزارش VirusTotal نسخه 4.0.1](https://www.virustotal.com/gui/file/6a31abbaa66cb30e8b4bd79af85236bd333677ef6ae78286ab3f90f92b57a2ca/detection)
 
-SHA-256 فایل:
-
-`6a31abbaa66cb30e8b4bd79af85236bd333677ef6ae78286ab3f90f92b57a2ca`
+<p align="right"><strong>SHA-256 فایل:</strong> <code dir="ltr">6a31abbaa66cb30e8b4bd79af85236bd333677ef6ae78286ab3f90f92b57a2ca</code></p>
 
 ## نکات مهم برای گوشی‌های شیائومی، ردمی و پوکو
 
